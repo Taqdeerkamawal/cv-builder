@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Professional CV Builder</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="print.css" media="print">
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+
+    <!-- FORM SECTION -->
+
+    <div class="form-box">
+
+        <h1>Professional CV Builder</h1>
+
+        <p>Create Your Professional CV</p>
+
+
+        <form id="cvForm">
+
+
+            <input type="text" id="fullName" placeholder="Full Name">
+
+
+            <input type="text" id="fatherName" placeholder="Father Name">
+
+
+            <input type="text" id="phone" placeholder="Phone Number">
+
+
+            <input type="email" id="email" placeholder="Email Address">
+
+
+            <textarea id="address" placeholder="Address"></textarea>
+
+
+            <input type="file" id="photo">
+
+
+            <textarea id="education" placeholder="Education"></textarea>
+
+
+            <textarea id="experience" placeholder="Experience"></textarea>
+
+
+            <textarea id="skills" placeholder="Skills"></textarea>
+
+
+            <textarea id="languages" placeholder="Languages"></textarea>
+
+
+            <p class="live-text">
+                Your CV updates automatically while you type
+            </p>
+
+
+        </form>
+
+
+    </div>
+
+
+
+    <!-- CV PREVIEW SECTION -->
+
+
+    <div id="cvPreview">
+
+
+        <!-- PHOTO -->
+
+        <div class="photo-box">
+
+            <img src="images/avatar.png" id="previewImage">
+
+        </div>
+
+
+
+        <!-- PERSONAL INFO -->
+
+
+        <div class="personal-info">
+
+
+            <h2 id="previewName">
+                Your Name
+            </h2>
+
+
+            <p id="previewFather">
+                Father Name
+            </p>
+
+
+            <p>
+                <span id="previewPhone">
+                    Phone Number
+                </span>
+            </p>
+
+
+            <p>
+                <span id="previewEmail">
+                    Email Address
+                </span>
+            </p>
+
+
+            <p>
+                <span id="previewAddress">
+                    Address
+                </span>
+            </p>
+
+
+        </div>
+
+
+
+        <!-- EDUCATION -->
+
+
+        <div class="section">
+
+            <h3>Education</h3>
+
+            <p id="previewEducation"></p>
+
+        </div>
+
+
+
+
+        <!-- EXPERIENCE -->
+
+
+        <div class="section">
+
+            <h3>Experience</h3>
+
+            <p id="previewExperience"></p>
+
+        </div>
+
+
+
+
+        <!-- SKILLS -->
+
+
+        <div class="section">
+
+            <h3>Skills</h3>
+
+            <p id="previewSkills"></p>
+
+        </div>
+
+
+
+
+        <!-- LANGUAGES -->
+
+
+        <div class="section">
+
+            <h3>Languages</h3>
+
+            <p id="previewLanguages"></p>
+
+        </div>
+
+
+
+    </div>
+
+
+
+</div>
+
+
+
+<div class="print-area">
+
+
+    <button id="printBtn" onclick="window.print()">
+
+        🖨 Print CV
+
+    </button>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
